@@ -8,7 +8,7 @@
 module "record" {
   for_each = local.enabled ? local.records : {}
 
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-route53-record-aws.git?ref=941bb87c37fcd6f7678eea2fb642eb0545e5bc82"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-route53-record-aws.git?ref=v1.1.2"
 
   context                = module.this.context
   zone_id                = var.zone_id
