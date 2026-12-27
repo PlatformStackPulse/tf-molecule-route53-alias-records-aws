@@ -23,14 +23,14 @@ management.
   interface for consistent naming and tagging.
 - **Enable/disable switch** — set `enabled = false` (directly or via `context`) to create
   no resources while keeping the module in the configuration.
-- **SHA-pinned atom source** — the underlying record atom is pinned to an immutable commit
+- **Tag-pinned atom source** — the underlying record atom is pinned to a release tag
   for reproducible builds.
 
 ## Usage
 
 ```hcl
 module "dns_aliases" {
-  source = "git::https://github.com/PlatformStackPulse/tf-molecule-route53-alias-records-aws.git?ref=<commit-sha>"
+  source = "git::https://github.com/PlatformStackPulse/tf-molecule-route53-alias-records-aws.git?ref=v1.0.1"
 
   namespace   = "psp"
   environment = "prod"
@@ -62,7 +62,7 @@ No providers.
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_record"></a> [record](#module\_record) | git::https://github.com/PlatformStackPulse/tf-atom-route53-record-aws.git | 941bb87c37fcd6f7678eea2fb642eb0545e5bc82 |
+| <a name="module_record"></a> [record](#module\_record) | git::https://github.com/PlatformStackPulse/tf-atom-route53-record-aws.git | v1.1.2 |
 | <a name="module_this"></a> [this](#module\_this) | git::https://github.com/PlatformStackPulse/tf-label.git | v1.0.0 |
 
 ### Resources
